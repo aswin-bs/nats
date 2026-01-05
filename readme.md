@@ -1,0 +1,1 @@
+nomad basic set up and understanding
