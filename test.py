@@ -1,1 +1,1 @@
-print("Welcome to nats")
+print("Welcome to nats test")
